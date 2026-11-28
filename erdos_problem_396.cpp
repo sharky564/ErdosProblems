@@ -649,7 +649,7 @@ bool exact_check(uint64_t n)
                 }
                 continue;
             }
-            if (p * p > temp)
+            if ((uint64_t)p * p > temp)
             {
                 if (temp > 2 * K)
                 {

@@ -496,7 +496,7 @@ bool exact_check389(uint64_t N, uint64_t m)
                 }
                 continue;
             }
-            if (p * p > temp)
+            if ((uint64_t)p * p > temp)
             {
                 if (temp > m)
                 {
